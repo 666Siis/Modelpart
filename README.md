@@ -1,2 +1,2 @@
-# DirectX12-LLM-Backend
+# Modelpart - DirectX12 System for LLMs
 Placeholder
